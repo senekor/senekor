@@ -8,8 +8,8 @@ Creator of:
   a Jujutsu tutorial for people with little to no prior VCS experience
 - [Rust for Embedded Developers](https://www.zhaw.ch/de/engineering/weiterbildung/detail/kurs/wbk-rust-for-embedded-developers):
   an in-person Rust course at the Zurich University of Applied Sciences (German)
-- (upcoming) [Flirt](https://blog.buenzli.dev/announcing-development-on-flirt/):
-  a code review tool optimized for iterating toward clean history
+- [Flirt](https://codeberg.org/flirt/flirt):
+  a code review tool optimized for iterating toward clean history (early development)
 
 Maintainer of:
 
